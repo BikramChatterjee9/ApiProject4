@@ -1,0 +1,44 @@
+<suite name="All Test Suite">
+    <test verbose="2" preserve-order="true" name="C:/Users/Vicky/Documents/NaveenAPI/ApiProject4">
+        <classes>
+            <class name="com.qa.basicAuth.BasicAuthTest">
+                <methods>
+                    <include name="m1"/>
+                </methods>
+            </class>
+            <class name="com.qa.contacts.CreateContactTest">
+                <methods>
+                    <include name="getContacts"/>
+                </methods>
+            </class>
+            <class name="com.qa.fakestore.ProductTest">
+                <methods>
+                    <include name="m1"/>
+                </methods>
+            </class>
+            <class name="com.qa.gorest.CreateUserTest">
+                <methods>
+                    <include name="createOneUser"/>
+                    <include name="createUserJson"/>
+                    <include name="deserelizeUserTest"/>
+                </methods>
+            </class>
+            <class name="com.qa.gorest.DeleteUserTest">
+                <methods>
+                    <include name="deleteUser"/>
+                </methods>
+            </class>
+            <class name="com.qa.gorest.GetUserTest">
+                <methods>
+                    <include name="getAllUsers"/>
+                    <include name="getUsersQuery"/>
+                </methods>
+            </class>
+            <class name="com.qa.gorest.UpdateUserTest">
+                <methods>
+                    <include name="updateUserPojo"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>
