@@ -11,7 +11,7 @@ import org.testng.annotations.Listeners;
 @Listeners(ChainTestListener.class)
 public class BaseTest {
 
-    public RestClient restClient;
+    public static RestClient restClient;
 
     public final String GO_REST_BASE_URL = "https://gorest.co.in";
     public final String CONTACTS_BASE_URL="https://thinking-tester-contact-list.herokuapp.com/";
