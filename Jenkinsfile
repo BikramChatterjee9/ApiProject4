@@ -16,7 +16,7 @@ pipeline {
                     dir('dev-api-tests') {
                         git 'https://github.com/BikramChatterjee9/ApiProject4.git'
 
-                        sh "mvn clean test -Dsurefire.suiteXmlFiles=src/test/resources/xmls/testng_regression.xml"
+                        bat "mvn clean test -Dsurefire.suiteXmlFiles=src/test/resources/xmls/testng_regression.xml"
                     }
                 }
             }
@@ -34,7 +34,7 @@ pipeline {
                     dir('qa-api-tests') {
                         git 'https://github.com/BikramChatterjee9/ApiProject4.git'
 
-                        sh "mvn clean test -Dsurefire.suiteXmlFiles=src/test/resources/xmls/testng_regression.xml"
+                        bat "mvn clean test -Dsurefire.suiteXmlFiles=src/test/resources/xmls/testng_regression.xml"
                     }
                 }
             }
@@ -52,7 +52,7 @@ pipeline {
                     dir('stage-api-tests') {
                         git 'https://github.com/BikramChatterjee9/ApiProject4.git'
 
-                        sh "mvn clean test -Dsurefire.suiteXmlFiles=src/test/resources/xmls/testng_regression.xml"
+                        bat "mvn clean test -Dsurefire.suiteXmlFiles=src/test/resources/xmls/testng_regression.xml"
                     }
                 }
             }
@@ -70,7 +70,7 @@ pipeline {
                     dir('prod-api-tests') {
                         git 'https://github.com/BikramChatterjee9/ApiProject4.git'
 
-                        sh "mvn clean test -Dsurefire.suiteXmlFiles=src/test/resources/xmls/testng_regression.xml"
+                        bat "mvn clean test -Dsurefire.suiteXmlFiles=src/test/resources/xmls/testng_regression.xml"
                     }
                 }
             }
